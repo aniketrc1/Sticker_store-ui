@@ -1,0 +1,33 @@
+react compontes 
+
+tow types of compontes in react 
+
+1) functionall
+
+2)class based (Depracted)
+
+
+## jsx (javascript xml)
+
+browser can not undetstand the jsx
+->so vita (bulid tool) convert the jsx into plan html,css,js 
+-> so converting jsx to js process called transplation 
+
+#transplation : converting form source to another source code   jsx --> js ,css,html
+
+tools name : esbulid,vite ,bable
+
+vite use internal esbulid is cx is written in go languge
+
+# npm create vite@latest kindness
+
+# npm create vite@latest project name
+
+why use vite 
+->dependancy 
+->transplation
+->hmr hot module replacmnet that does when we rfesrh 
+
+
+** react use reonciliation algorithm to update the dom 
+# reonciliation -> internal take the how much minmal chnage are refalct are chnage that
